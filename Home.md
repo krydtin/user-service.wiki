@@ -27,3 +27,36 @@ mvn clean install
 java -jar target/user-service.jar
 ```
 
+### Registration
+`HTTP POST /signup`
+
+Body
+
+```
+{
+	"username":"admin",
+	"password":"password",
+	"address": "Bangkok",
+	"phone": "021234567",
+	"salary": 20000
+}
+```
+
+### Signin
+`HTTP POST /signin`
+
+Body
+
+```
+{
+	"username":"admin",
+	"password":"password"
+}
+```
+
+### Get User
+`HTTP GET /users/:id`
+
+Headers
+
+`Authorization: Bearer <token>`
