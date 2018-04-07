@@ -60,3 +60,6 @@ Body
 Headers
 
 `Authorization: Bearer <token>`
+
+### Note
+**This project run a H2 database in In-Memory mode.
