@@ -55,7 +55,7 @@ Body
 ```
 
 ### Get User
-`HTTP GET /users/:id`
+`HTTP GET /users/:username`
 
 Headers
 
